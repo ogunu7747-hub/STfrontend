@@ -1,6 +1,5 @@
 node_modules/
 .next/
-.env.local
 out/
 *.log
 /playwright-report/
@@ -9,3 +8,4 @@ out/
 tsconfig.tsbuildinfo
 package-lock.json
 .kiro
+config.bat
